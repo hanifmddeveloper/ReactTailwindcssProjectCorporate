@@ -7,7 +7,7 @@ const Banner = () => {
    <section>
     <Container>
         <div className='' >
-            <img src={Ban} alt=''/>
+           <a href='#'><img src={Ban} alt=''/></a>
         </div>
     </Container>
    </section>
